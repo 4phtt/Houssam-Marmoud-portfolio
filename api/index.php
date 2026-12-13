@@ -36,6 +36,7 @@ $modules = [
         ["title" => "Mongodb-at2 - Rapport2", "file" => "docs/Mongodb Atelier 2.pdf"],
         ["title" => "Mongodb-at3 - Rapport3", "file" => "docs/Mongodb Atelier 3.pdf"],
         ["title" => "Mongodb-at4 - Rapport4", "file" => "docs/Mongodb Atelier 4.pdf"],
+        ["title" => "Mongodb-at5 - Rapport5", "file" => "docs/Mongodb Atelier 5.pdf"],
     ]],
     ["code" => "M204", "name" => "Développement front-end"],
     ["code" => "M205", "name" => "Développement back-end"],
