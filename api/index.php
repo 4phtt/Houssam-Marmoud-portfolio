@@ -37,6 +37,8 @@ $modules = [
         ["title" => "Mongodb-at3 - Rapport3", "file" => "docs/Mongodb Atelier 3.pdf"],
         ["title" => "Mongodb-at4 - Rapport4", "file" => "docs/Mongodb Atelier 4.pdf"],
         ["title" => "Mongodb-at5 - Rapport5", "file" => "docs/Mongodb Atelier 5.pdf"],
+        ["title" => "Mongodb-at6 - Rapport6", "file" => "https://gitlab.com/4phtt/atelier-6-gui-atlas"],
+        
     ]],
     ["code" => "M204", "name" => "Développement front-end"],
     ["code" => "M205", "name" => "Développement back-end"],
