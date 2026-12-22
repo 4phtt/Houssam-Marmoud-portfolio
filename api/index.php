@@ -43,7 +43,7 @@ $modules = [
     ]],
     ["code" => "M204", "name" => "Développement front-end",
     "docs" => [
-        ["title" => "Atelier 1 - Rappel JS", "file" => "docs/AtRappel JS.pdf"],
+        ["title" => "Atelier 1 - Rappel JS", "file" => "docs/At1Rappel JS.pdf"],
 
     ]],
     ["code" => "M205", "name" => "Développement back-end"],
