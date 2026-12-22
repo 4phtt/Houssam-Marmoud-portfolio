@@ -41,7 +41,11 @@ $modules = [
         ["title" => "Mongodb-at7 - Rapport7", "file" => "docs/Mongodb Atelier 7.pdf"],
 
     ]],
-    ["code" => "M204", "name" => "Développement front-end"],
+    ["code" => "M204", "name" => "Développement front-end",
+    "docs" => [
+        ["title" => "Atelier 1 - Rappel JS", "file" => "docs/AtRappel JS.pdf"],
+
+    ]],
     ["code" => "M205", "name" => "Développement back-end"],
     ["code" => "M206", "name" => "Création d'une application Cloud native"],
     ["code" => "M207", "name" => "Projet de synthèse"]
