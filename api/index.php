@@ -46,8 +46,8 @@ $modules = [
         ["title" => "Atelier 1 - Rappel JS", "file" => "docs/At1Rappel JS.pdf"],
         ["title" => "Atelier 2 - Rappel JS", "file" => "docs/At2 jeu Pierre - Feuille - Ciseaux.pdf"],
         ["title" => "Atelier 3 - Rappel JS", "file" => "docs/At3 Quran-app.pdf"],
-        ["title" => "Atelier 3 - Rappel JS", "file" => "https://4phtt.gitlab.io/fruityapp/"],
-        
+        ["title" => "Atelier React 1 - React JS", "file" => "https://4phtt.gitlab.io/fruityapp/"],
+
 
 
     ]],
