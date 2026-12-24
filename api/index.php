@@ -45,6 +45,8 @@ $modules = [
     "docs" => [
         ["title" => "Atelier 1 - Rappel JS", "file" => "docs/At1Rappel JS.pdf"],
         ["title" => "Atelier 2 - Rappel JS", "file" => "docs/At2 jeu Pierre - Feuille - Ciseaux.pdf"],
+        ["title" => "Atelier 3 - Rappel JS", "file" => "docs/At3 Quran-app.pdf"],
+
 
     ]],
     ["code" => "M205", "name" => "Développement back-end"],
